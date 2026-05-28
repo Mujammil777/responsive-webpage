@@ -1,0 +1,39 @@
+body{
+  margin:0;
+  font-family:arial;
+  text-align:center;
+}
+
+h2{
+  background: black;
+  color:white;
+  padding:15px;
+}
+
+.main{
+  display:flex;
+  justify-content:space-around;
+  margin-top:30px;
+}
+
+.box1,.box2,.box3{
+  width:100px;
+  height:100px;
+  background:lightblue;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+/* mobile view */
+@media(max-width:600px){
+  .main{
+    flex-direction:column;
+    align-items:center;
+  }
+
+  .box1,.box2,.box3{
+    margin:10px;
+    background:lightgreen;
+  }
+}
